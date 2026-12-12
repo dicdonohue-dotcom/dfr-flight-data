@@ -1,0 +1,24 @@
+agency,state,dashboard_url,calls_responded,avg_response_sec,avg_response_reduction_pct,cleared_no_patrol,subjects_located,first_on_scene_pct,window_note
+Alhambra PD,CA,https://community.alhambra.ca.us.aerodome.com/,154,81.7,86,14,123,87,not stated
+Elk Grove PD,CA,https://community.elk-grove.ca.us.aerodome.com/,301,138.9,77,26,498,65,not stated
+Aurora PD,CO,https://community.aurora.co.us.aerodome.com/,331,79.1,87,41,427,54,not stated
+Hawthorne PD,CA,https://community.hawthorne.ca.us.aerodome.com/,42,,,9,46,81,not stated
+Mesa PD,AZ,https://community.mesa.az.us.aerodome.com/,138,105.1,83,1,86,69,not stated
+Las Cruces PD,NM,https://community.las-cruces.nm.us.aerodome.com/,351,117.1,81,6,155,53,not stated
+Toledo PD,OH,https://community.toledo.oh.us.aerodome.com/,516,122.2,80,38,173,68,not stated
+Prosper PD,TX,https://community.prosper.tx.us.aerodome.com/,148,175.8,71,5,36,40,not stated
+Scottsdale PD,AZ,https://community.scottsdale.az.us.aerodome.com/,11,57.9,90,0,1,44,not stated
+South Bend PD,IN,https://community.south-bend.in.us.aerodome.com/,140,102.1,83,0,39,13,not stated
+Conyers PD,GA,https://community.conyers.ga.us.aerodome.com/,56,65.5,89,4,5,14,not stated
+Hemet PD,CA,https://community.hemet.ca.us.aerodome.com/,146,99.9,83,63,71,84,not stated
+San Rafael PD,CA,https://community.san-rafael.ca.us.aerodome.com/,127,73.4,88,26,82,60,since CAD integration 2026-02-20
+Humble PD,TX,https://community.humble.tx.us.aerodome.com/,28,42.1,93,0,16,67,not stated
+Mooresville PD,NC,https://community.mooresville.nc.us.aerodome.com/,236,102.6,83,8,491,41,not stated
+Castle Rock PD,CO,https://community.castle-rock.co.us.aerodome.com/,69,77.4,87,18,55,82,not stated
+El Segundo PD,CA,https://community.el-segundo.ca.us.aerodome.com/,25,,,2,16,76,not stated
+Buena Park PD,CA,https://community.buena-park.ca.us.aerodome.com/,49,79.6,87,4,20,59,not stated
+Dunwoody PD,GA,https://community.dunwoody.ga.us.aerodome.com/,2,16.5,97,0,3,100,not stated
+Fort Worth PD,TX,https://community.fort-worth.tx.us.aerodome.com/,3,,,0,3,67,not stated
+Harvey PD,IL,https://community.harvey.il.us.aerodome.com/,29,57.7,90,0,24,19,not stated
+Suisun City PD,CA,https://community.suisun-city.ca.us.aerodome.com/,0,22.5,96,0,0,,not stated
+Galveston PD,TX,https://community.galveston.tx.us.aerodome.com/,101,,,8,66,44,not stated

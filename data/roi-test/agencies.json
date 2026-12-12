@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Chula Vista, CA",
+  "inputs": {
+   "total": [
+    92000,
+    "reported",
+    "https://www.chulavistaca.gov/home/showpublisheddocument/29399/638775696271870000",
+    "About 92,000 calls for service, Jan 1 2024 to Jan 11 2025 (AB 481 report). Context only."
+   ],
+   "calls": [
+    3114,
+    "reported",
+    "https://www.chulavistaca.gov/home/showpublisheddocument/29399/638775696271870000",
+    "3,114 DFR flights in 2024 (AB 481 report). Flights used as DFR calls."
+   ],
+   "nod": [
+    18.5,
+    "derived",
+    "https://www.chulavistaca.gov/home/showpublisheddocument/30739/639143680318330000",
+    "4,629 calls where patrol did not need to respond \u00f7 25,000 missions since 2018 (press release, May 2026)."
+   ],
+   "rate": [
+    80.31,
+    "derived",
+    "https://transparentcalifornia.com/salaries/chula-vista/?page=7",
+    "Average base pay + benefits of 5 top-step Peace Officer rows (2024) \u00f7 2,080 hrs. Excludes overtime and other pay."
+   ],
+   "fee": [
+    1897608,
+    "derived",
+    "https://www.chulavistaca.gov/home/showpublisheddocument/29399/638775696271870000",
+    "$1.5M/yr budgeted DFR unit (includes lieutenant, sergeant, 2 pilots, contract staff) + $322,608 weekend night flying + ~$75,000 maintenance and batteries. Consistent with iNewsource: Flock at $700k/yr would save ~$1.2M/yr."
+   ],
+   "psal": [
+    0,
+    "derived",
+    "https://www.chulavistaca.gov/home/showpublisheddocument/29399/638775696271870000",
+    "Staff already inside the $1.5M unit cost, so 0 here to avoid double counting."
+   ]
+  }
+ },
+ {
+  "name": "Cincinnati, OH",
+  "inputs": {
+   "total": [
+    343677,
+    "reported",
+    "https://www.cincinnati-oh.gov/ecc/about-ecc/performance/",
+    "911 total calls, 2023 (ECC performance page). Police CFS count not published there; this is a proxy. Context only."
+   ],
+   "calls": [
+    10154,
+    "derived",
+    "https://local12.com/news/local/cincinnati-police-drones-first-responders-program-results-what-cpd-learned-after-1-year-technology-crime",
+    "Nearly 11,000 drone responses from late July 2025 to Aug 31 2026 (~13 months), annualized \u00d712/13. Current pace is higher (~100 flights/day), so this understates future volume."
+   ],
+   "nod": [
+    24,
+    "reported",
+    "https://local12.com/news/local/cincinnati-police-drones-first-responders-program-results-what-cpd-learned-after-1-year-technology-crime",
+    "A little over 2,600 of ~11,000 responses (about 24%) did not require additional police presence. A separate quote puts officer release at 21% (Police1)."
+   ],
+   "rate": [
+    85.33,
+    "derived",
+    "https://www.cincinnati-oh.gov/Police/join-cpd/",
+    "Top-step officer salary $99,740 \u00f7 0.562 (BLS ECEC, state/local service workers: wages are 56.2% of total compensation) \u00f7 2,080 hrs."
+   ],
+   "fee": [
+    600000,
+    "derived",
+    "https://dronexl.co/2025/11/30/cincinnati-pd-skydio-drone-program-costs",
+    "$4.8M drone program through 2033 spread over 8 years (2026-2033). Unclear whether the ~$450k/yr software, $250k/yr Dedrone radar and $200k/yr command center are inside the $4.8M; if not, true cost is much higher."
+   ],
+   "psal": [
+    885000,
+    "assumption",
+    "https://www.aol.com/articles/cincinnati-drone-cops-now-cover-041526509.html",
+    "Program is staffed 24/7, headcount not published. Assumed one operator seat 24/7 = 5 FTE \u00d7 $177k loaded ($85.33 \u00d7 2,080)."
+   ]
+  }
+ },
+ {
+  "name": "Oceanside, CA",
+  "inputs": {
+   "calls": [
+    1200,
+    "derived",
+    "https://ncpipeline.substack.com/p/oceanside-expands-police-drone-program",
+    "~1,300 calls during the 13-month, 2-dock pilot, annualized \u00d712/13."
+   ],
+   "nod": [
+    30.2,
+    "derived",
+    "https://ncpipeline.substack.com/p/oceanside-expands-police-drone-program",
+    "392 calls cleared remotely without dispatching officers \u00f7 ~1,300 calls."
+   ],
+   "rate": [
+    71.6,
+    "derived",
+    "https://transparentcalifornia.com/salaries/2025/oceanside/?page=10",
+    "Average base pay + benefits of 13 Police Officer rows (2025) \u00f7 2,080 hrs. Excludes overtime and other pay."
+   ],
+   "fee": [
+    136511,
+    "derived",
+    "https://ncpipeline.substack.com/p/oceanside-expands-police-drone-program",
+    "Axon 5-year contract $682,556 \u00f7 5. Year 1 is $99,224 and later years ~$145,833."
+   ],
+   "psal": [
+    375000,
+    "assumption",
+    "https://ncpipeline.substack.com/p/oceanside-expands-police-drone-program",
+    "Pilot needed a one-time $406,247 General Fund increase for overtime, annualized \u00d712/13. Assumes operators are still staffed on overtime after expansion; not confirmed."
+   ]
+  }
+ },
+ {
+  "name": "Orlando, FL (prospective)",
+  "inputs": {
+   "calls": [
+    15117,
+    "assumption",
+    "https://bungalower.com/2026/02/20/opd-tested-a-drone-it-beat-officers-to-the-scene-1-3-of-the-time-now-they-want-11-more/",
+    "Program went live June 17 2026; no results yet. 7-week, 1-drone trial handled 185 calls = ~1,374/yr per drone, \u00d7 11 drones. Likely high, since docks overlap."
+   ],
+   "nod": [
+    18.5,
+    "assumption",
+    "https://www.chulavistaca.gov/home/showpublisheddocument/30739/639143680318330000",
+    "Orlando has not published a no-dispatch rate. Chula Vista's 18.5% used as a placeholder."
+   ],
+   "rate": [
+    63.79,
+    "derived",
+    "https://www.orlando.gov/Public-Safety/OPD/Careers-at-the-Orlando-Police-Department",
+    "Starting certified officer base $74,559 (Oct 2026) \u00f7 0.562 (BLS ECEC) \u00f7 2,080. Starting pay, so it understates the average officer."
+   ],
+   "fee": [
+    759322,
+    "reported",
+    "https://bungalower.com/2026/02/20/opd-tested-a-drone-it-beat-officers-to-the-scene-1-3-of-the-time-now-they-want-11-more/",
+    "Estimated annual cost of the Axon/Skydio drone amendment ($6.8M over full 9-year term)."
+   ],
+   "psal": [
+    0,
+    "assumption",
+    "https://dronexl.co/2026/06/20/orlando-police-11-drone-skydio-dfr/",
+    "Staffing not published; assumed absorbed by the existing Real Time Crime Center. Generous to the program."
+   ]
+  }
+ }
+]
