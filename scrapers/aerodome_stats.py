@@ -4,6 +4,9 @@ Usage: python scrapers/aerodome_stats.py data/dashboards/aerodome_slugs.txt > da
 Each line of the slugs file is a subdomain stem such as "aurora.co.us"
 (dashboard: https://community.aurora.co.us.aerodome.com/).
 
+NOTE (2026-12-12): Aerodome community dashboards now serve robots.txt "Disallow: /" and a Cloudflare
+bot challenge, so this script will (correctly) skip every host. Kept for reference only.
+
 Polite by design: checks robots.txt for every host, skips disallowed pages,
 and waits between requests. Needs network access to *.aerodome.com.
 """

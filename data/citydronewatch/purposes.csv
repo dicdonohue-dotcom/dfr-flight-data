@@ -1,0 +1,783 @@
+slug,purpose_class,flights,share_pct
+cincinnati-police-department,Call for service,27317,99
+cincinnati-police-department,Not stated,164,1
+colorado-springs-police-department,Drone as first responder,13720,97
+colorado-springs-police-department,Not stated,212,2
+colorado-springs-police-department,Training and testing,157,1
+los-angeles-police-department-trial,Radio call,10882,81
+los-angeles-police-department-trial,Patrol support,1111,8
+los-angeles-police-department-trial,Training and testing,760,6
+los-angeles-police-department-trial,Call for service,623,5
+los-angeles-police-department-trial,Not stated,86,1
+los-angeles-police-department-trial,Other,2,0
+wichita-police-department,Call for service,3718,46
+wichita-police-department,Events,1998,25
+wichita-police-department,Training and testing,1436,18
+wichita-police-department,Search,405,5
+wichita-police-department,Not stated,275,3
+wichita-police-department,Traffic and crashes,196,2
+wichita-police-department,Other,78,1
+laredo-police-department,Call for service,4268,59
+laredo-police-department,Traffic and crashes,1087,15
+laredo-police-department,Patrol support,1013,14
+laredo-police-department,Other,656,9
+laredo-police-department,Not stated,176,2
+laredo-police-department,Training and testing,3,0
+philadelphia-police-department,Call for service,2090,53
+philadelphia-police-department,Events,641,16
+philadelphia-police-department,Other,499,13
+philadelphia-police-department,Patrol support,209,5
+philadelphia-police-department,Not stated,190,5
+philadelphia-police-department,Training and testing,190,5
+philadelphia-police-department,Drone as first responder,82,2
+philadelphia-police-department,Traffic and crashes,48,1
+philadelphia-police-department,Search,24,1
+dearborn-police-department,Search,1835,30
+dearborn-police-department,Patrol support,1800,29
+dearborn-police-department,Traffic and crashes,962,16
+dearborn-police-department,Training and testing,618,10
+dearborn-police-department,Call for service,355,6
+dearborn-police-department,Other,273,4
+dearborn-police-department,Assisting another agency,196,3
+dearborn-police-department,Not stated,100,2
+milwaukee-police-department,Call for service,2385,40
+milwaukee-police-department,Training and testing,1636,28
+milwaukee-police-department,Patrol support,1500,25
+milwaukee-police-department,Events,228,4
+milwaukee-police-department,Not stated,80,1
+milwaukee-police-department,Other,59,1
+milwaukee-police-department,Search,56,1
+rochester-police-department-mn,Call for service,2172,55
+rochester-police-department-mn,Training and testing,783,20
+rochester-police-department-mn,Events,734,19
+rochester-police-department-mn,Other,99,3
+rochester-police-department-mn,Search,84,2
+rochester-police-department-mn,Traffic and crashes,57,1
+rochester-police-department-mn,Not stated,21,1
+brookhaven-pd-g47-beta-org,Drone as first responder,3516,97
+brookhaven-pd-g47-beta-org,Not stated,85,2
+brookhaven-pd-g47-beta-org,Training and testing,18,0
+brookhaven-pd-g47-beta-org,Other,4,0
+concord-police-department,Call for service,2562,63
+concord-police-department,Patrol support,525,13
+concord-police-department,Traffic and crashes,386,10
+concord-police-department,Other,215,5
+concord-police-department,Training and testing,121,3
+concord-police-department,Search,81,2
+concord-police-department,Assisting another agency,78,2
+concord-police-department,Events,46,1
+concord-police-department,Not stated,41,1
+santa-ana-police-department,Call for service,3103,79
+santa-ana-police-department,Training and testing,604,15
+santa-ana-police-department,Not stated,180,5
+santa-ana-police-department,Other,20,1
+brooklyn-park-police-department,Call for service,2094,73
+brooklyn-park-police-department,Training and testing,323,11
+brooklyn-park-police-department,Not stated,315,11
+brooklyn-park-police-department,Search,113,4
+brooklyn-park-police-department,Other,41,1
+greeley-police-department,Call for service,2820,89
+greeley-police-department,Other,308,10
+greeley-police-department,Not stated,26,1
+greeley-police-department,Traffic and crashes,23,1
+greeley-police-department,Assisting another agency,4,0
+greeley-police-department,Search,2,0
+greeley-police-department,Patrol support,2,0
+st-paul-police-department,Call for service,1783,67
+st-paul-police-department,Not stated,718,27
+st-paul-police-department,Training and testing,76,3
+st-paul-police-department,Search,69,3
+st-paul-police-department,Other,26,1
+denver-police-department,Patrol support,2343,96
+denver-police-department,Not stated,55,2
+denver-police-department,Other,37,2
+denver-police-department,Training and testing,7,0
+south-san-francisco-police-department,Call for service,1465,69
+south-san-francisco-police-department,Traffic and crashes,281,13
+south-san-francisco-police-department,Search,148,7
+south-san-francisco-police-department,Other,91,4
+south-san-francisco-police-department,Assisting another agency,67,3
+south-san-francisco-police-department,Events,49,2
+south-san-francisco-police-department,Not stated,8,0
+arvada-police-department,Call for service,878,37
+arvada-police-department,Other,652,28
+arvada-police-department,Training and testing,402,17
+arvada-police-department,Assisting another agency,142,6
+arvada-police-department,Traffic and crashes,105,4
+arvada-police-department,Patrol support,88,4
+arvada-police-department,Not stated,44,2
+arvada-police-department,Search,25,1
+arvada-police-department,Events,20,1
+caldwell-police-department,Call for service,1639,86
+caldwell-police-department,Training and testing,262,14
+caldwell-police-department,Not stated,10,1
+caldwell-police-department,Other,1,0
+ramapo-town-police-department,Not stated,485,27
+ramapo-town-police-department,Other,403,23
+ramapo-town-police-department,Training and testing,305,17
+ramapo-town-police-department,Call for service,233,13
+ramapo-town-police-department,Traffic and crashes,229,13
+ramapo-town-police-department,Patrol support,97,5
+ramapo-town-police-department,Assisting another agency,18,1
+minnetonka-police-department,Call for service,885,60
+minnetonka-police-department,Training and testing,385,26
+minnetonka-police-department,Not stated,111,8
+minnetonka-police-department,Other,92,6
+lewisville-police-department-tx-dfr,Call for service,1954,84
+lewisville-police-department-tx-dfr,Other,270,12
+lewisville-police-department-tx-dfr,Training and testing,83,4
+lewisville-police-department-tx-dfr,Not stated,17,1
+lewisville-police-department-tx-dfr,Events,9,0
+durango-police-department,Patrol support,1405,89
+durango-police-department,Assisting another agency,112,7
+durango-police-department,Training and testing,62,4
+durango-police-department,Not stated,6,0
+st-cloud-police-department,Call for service,705,50
+st-cloud-police-department,Other,200,14
+st-cloud-police-department,Search,143,10
+st-cloud-police-department,Traffic and crashes,135,10
+st-cloud-police-department,Events,108,8
+st-cloud-police-department,Not stated,64,5
+st-cloud-police-department,Assisting another agency,43,3
+st-cloud-police-department,Training and testing,5,0
+duluth-police-department,Call for service,832,79
+duluth-police-department,Training and testing,195,18
+duluth-police-department,Other,20,2
+duluth-police-department,Not stated,11,1
+vanderbilt-university-police-department,Not stated,904,86
+vanderbilt-university-police-department,Events,85,8
+vanderbilt-university-police-department,Call for service,51,5
+vanderbilt-university-police-department,Other,15,1
+conroe-police-department,Call for service,596,51
+conroe-police-department,Patrol support,165,14
+conroe-police-department,Other,131,11
+conroe-police-department,Training and testing,109,9
+conroe-police-department,Traffic and crashes,91,8
+conroe-police-department,Search,78,7
+conroe-police-department,Not stated,4,0
+santa-clara-county-sheriff-s-office,Call for service,633,74
+santa-clara-county-sheriff-s-office,Search,120,14
+santa-clara-county-sheriff-s-office,Other,79,9
+santa-clara-county-sheriff-s-office,Not stated,23,3
+tampa-police-department,Call for service,532,61
+tampa-police-department,Traffic and crashes,131,15
+tampa-police-department,Events,121,14
+tampa-police-department,Training and testing,55,6
+tampa-police-department,Search,27,3
+tampa-police-department,Not stated,13,1
+cobb-county-police-department,Patrol support,385,46
+cobb-county-police-department,Training and testing,336,40
+cobb-county-police-department,Not stated,70,8
+cobb-county-police-department,Search,30,4
+cobb-county-police-department,Other,21,2
+int-dfr-and-rfd-platform,Not stated,693,93
+int-dfr-and-rfd-platform,Call for service,32,4
+int-dfr-and-rfd-platform,Other,18,2
+laurel-police-department,Call for service,873,83
+laurel-police-department,Training and testing,104,10
+laurel-police-department,Traffic and crashes,38,4
+laurel-police-department,Not stated,26,2
+laurel-police-department,Other,16,2
+denton-police-department,Call for service,685,94
+denton-police-department,Other,31,4
+denton-police-department,Events,10,1
+denton-police-department,Not stated,4,1
+overland-park-police-department,Call for service,682,93
+overland-park-police-department,Not stated,34,5
+overland-park-police-department,Other,20,3
+overland-park-police-department,Training and testing,1,0
+bloomington-police-department,Training and testing,333,59
+bloomington-police-department,Call for service,73,13
+bloomington-police-department,Events,64,11
+bloomington-police-department,Other,50,9
+bloomington-police-department,Not stated,43,8
+killeen-police-department,Patrol support,606,85
+killeen-police-department,Other,99,14
+killeen-police-department,Not stated,12,2
+belmont-police-department,Assisting another agency,173,33
+belmont-police-department,Training and testing,142,27
+belmont-police-department,Other,130,25
+belmont-police-department,Call for service,62,12
+belmont-police-department,Not stated,17,3
+washington-county-sheriff-s-office-oregon,Patrol support,507,53
+washington-county-sheriff-s-office-oregon,Other,227,24
+washington-county-sheriff-s-office-oregon,Training and testing,154,16
+washington-county-sheriff-s-office-oregon,Traffic and crashes,59,6
+washington-county-sheriff-s-office-oregon,Not stated,5,1
+montgomery-county-pd-g47-beta,Drone as first responder,430,95
+montgomery-county-pd-g47-beta,Other,19,4
+montgomery-county-pd-g47-beta,Not stated,6,1
+university-of-illinois-urbana-champaign,Training and testing,351,64
+university-of-illinois-urbana-champaign,Call for service,103,19
+university-of-illinois-urbana-champaign,Events,62,11
+university-of-illinois-urbana-champaign,Other,19,3
+university-of-illinois-urbana-champaign,Search,13,2
+university-of-illinois-urbana-champaign,Not stated,2,0
+new-orleans-police-department,Events,388,46
+new-orleans-police-department,Call for service,275,33
+new-orleans-police-department,Other,95,11
+new-orleans-police-department,Training and testing,67,8
+new-orleans-police-department,Search,11,1
+new-orleans-police-department,Not stated,6,1
+menifee-police-department,Call for service,383,82
+menifee-police-department,Training and testing,65,14
+menifee-police-department,Not stated,18,4
+detroit-fire-department,Training and testing,203,47
+detroit-fire-department,Patrol support,196,45
+detroit-fire-department,Other,31,7
+detroit-fire-department,Not stated,5,1
+metropolitan-nashville-police-department,Other,197,50
+metropolitan-nashville-police-department,Call for service,196,50
+metropolitan-nashville-police-department,Search,2,1
+monroe-county-sheriff-s-office,Patrol support,185,39
+monroe-county-sheriff-s-office,Other,121,25
+monroe-county-sheriff-s-office,Search,102,21
+monroe-county-sheriff-s-office,Training and testing,44,9
+monroe-county-sheriff-s-office,Not stated,28,6
+chesterfield-county-police-department,Training and testing,276,55
+chesterfield-county-police-department,Call for service,229,45
+chesterfield-county-police-department,Not stated,1,0
+melrose-park-police-department,Call for service,354,69
+melrose-park-police-department,Not stated,68,13
+melrose-park-police-department,Training and testing,44,9
+melrose-park-police-department,Other,26,5
+melrose-park-police-department,Events,21,4
+cherry-hill-police-department,Training and testing,392,88
+cherry-hill-police-department,Other,38,9
+cherry-hill-police-department,Call for service,5,1
+cherry-hill-police-department,Patrol support,4,1
+cherry-hill-police-department,Not stated,3,1
+cherry-hill-police-department,Search,1,0
+bellingham-police-department,Other,358,45
+bellingham-police-department,Call for service,347,44
+bellingham-police-department,Training and testing,64,8
+bellingham-police-department,Not stated,18,2
+bellingham-police-department,Traffic and crashes,5,1
+cleveland-division-of-police,Events,147,43
+cleveland-division-of-police,Call for service,109,32
+cleveland-division-of-police,Training and testing,65,19
+cleveland-division-of-police,Other,23,7
+cleveland-division-of-police,Not stated,1,0
+san-mateo-police-department,Call for service,341,58
+san-mateo-police-department,Other,230,39
+san-mateo-police-department,Not stated,14,2
+the-university-of-tennessee-knoxville,Events,213,52
+the-university-of-tennessee-knoxville,Training and testing,138,34
+the-university-of-tennessee-knoxville,Other,25,6
+the-university-of-tennessee-knoxville,Call for service,19,5
+the-university-of-tennessee-knoxville,Not stated,8,2
+the-university-of-tennessee-knoxville,Assisting another agency,5,1
+everett-police-department,Call for service,225,91
+everett-police-department,Training and testing,20,8
+everett-police-department,Not stated,3,1
+calcasieu-parish-sheriff-s-office,Drone as first responder,186,97
+calcasieu-parish-sheriff-s-office,Call for service,4,2
+calcasieu-parish-sheriff-s-office,Not stated,1,1
+calcasieu-parish-sheriff-s-office,Training and testing,1,1
+el-cajon-pd,Call for service,212,72
+el-cajon-pd,Not stated,35,12
+el-cajon-pd,Training and testing,30,10
+el-cajon-pd,Other,18,6
+page-police-department,Other,124,74
+page-police-department,Training and testing,36,21
+page-police-department,Events,7,4
+page-police-department,Call for service,1,1
+hawaii-department-of-law-enforcement,Training and testing,144,40
+hawaii-department-of-law-enforcement,Other,91,25
+hawaii-department-of-law-enforcement,Traffic and crashes,91,25
+hawaii-department-of-law-enforcement,Not stated,21,6
+hawaii-department-of-law-enforcement,Call for service,16,4
+dallas-police-department,Training and testing,152,94
+dallas-police-department,Other,9,6
+kansas-city-fire-department,Call for service,47,38
+kansas-city-fire-department,Events,35,28
+kansas-city-fire-department,Not stated,28,22
+kansas-city-fire-department,Training and testing,15,12
+university-of-arizona-real-time-coordination-center,Not stated,203,63
+university-of-arizona-real-time-coordination-center,Call for service,92,28
+university-of-arizona-real-time-coordination-center,Training and testing,29,9
+hollywood-police-department,Not stated,67,63
+hollywood-police-department,Training and testing,18,17
+hollywood-police-department,Events,8,7
+hollywood-police-department,Other,8,7
+hollywood-police-department,Patrol support,6,6
+pacifica-police-department,Other,71,63
+pacifica-police-department,Training and testing,38,34
+pacifica-police-department,Not stated,4,4
+upper-arlington-police-division,Not stated,52,54
+upper-arlington-police-division,Training and testing,35,36
+upper-arlington-police-division,Other,10,10
+fitchburg-police-department,Other,39,41
+fitchburg-police-department,Not stated,33,35
+fitchburg-police-department,Call for service,22,23
+prince-william-county-police-department,Call for service,86,48
+prince-william-county-police-department,Other,66,37
+prince-william-county-police-department,Traffic and crashes,22,12
+prince-william-county-police-department,Not stated,3,2
+prince-william-county-police-department,Training and testing,2,1
+watchung-police-department,Training and testing,49,58
+watchung-police-department,Other,36,42
+rowlett-police-department,Call for service,49,52
+rowlett-police-department,Other,25,27
+rowlett-police-department,Not stated,14,15
+rowlett-police-department,Events,6,6
+virginia-beach-police-department,Call for service,76,90
+virginia-beach-police-department,Not stated,7,8
+virginia-beach-police-department,Other,1,1
+tulsa-fire-department,Call for service,39,44
+tulsa-fire-department,Other,25,28
+tulsa-fire-department,Not stated,13,15
+tulsa-fire-department,Training and testing,12,13
+pickens-county-sheriffs-office,Other,100,59
+pickens-county-sheriffs-office,Training and testing,58,34
+pickens-county-sheriffs-office,Call for service,11,6
+pickens-county-sheriffs-office,Search,1,1
+sterling-heights-police-department,Other,26,29
+sterling-heights-police-department,Patrol support,25,28
+sterling-heights-police-department,Training and testing,24,27
+sterling-heights-police-department,Not stated,6,7
+sterling-heights-police-department,Assisting another agency,6,7
+sterling-heights-police-department,Traffic and crashes,2,2
+rye-city-police-department,Other,36,57
+rye-city-police-department,Training and testing,22,35
+rye-city-police-department,Not stated,5,8
+fairfax-county-police-department,Not stated,37,97
+fairfax-county-police-department,Call for service,1,3
+hampton-police-department,Other,47,63
+hampton-police-department,Call for service,26,35
+hampton-police-department,Not stated,1,1
+hampton-police-department,Traffic and crashes,1,1
+dutchess-county-sheriff-s-office-uas-unit,Training and testing,31,62
+dutchess-county-sheriff-s-office-uas-unit,Other,18,36
+dutchess-county-sheriff-s-office-uas-unit,Not stated,1,2
+orange-county-sheriff-s-department,Call for service,204,87
+orange-county-sheriff-s-department,Training and testing,26,11
+orange-county-sheriff-s-department,Not stated,3,1
+orange-county-sheriff-s-department,Patrol support,1,0
+sunrise-police-department,Training and testing,36,77
+sunrise-police-department,Other,7,15
+sunrise-police-department,Not stated,4,9
+appleton-police-department,Call for service,38,48
+appleton-police-department,Training and testing,17,22
+appleton-police-department,Other,14,18
+appleton-police-department,Not stated,7,9
+appleton-police-department,Traffic and crashes,3,4
+west-palm-beach-police-department,Not stated,46,88
+west-palm-beach-police-department,Call for service,4,8
+west-palm-beach-police-department,Other,2,4
+addison-police-department,Other,349,93
+addison-police-department,Not stated,25,7
+niles-police-department,Call for service,28,51
+niles-police-department,Events,12,22
+niles-police-department,Training and testing,12,22
+niles-police-department,Other,3,5
+gerrittsen-beach-fire-department,Other,24,52
+gerrittsen-beach-fire-department,Training and testing,14,30
+gerrittsen-beach-fire-department,Not stated,8,17
+csu-long-beach-trial,Other,37,100
+hamilton-police-department,Not stated,32,100
+tennessee-department-of-transportation-tdot,Other,28,85
+tennessee-department-of-transportation-tdot,Not stated,5,15
+el-dorado-police-department-kansas,Other,21,62
+el-dorado-police-department-kansas,Events,10,29
+el-dorado-police-department-kansas,Search,3,9
+chiefland-police-department,Training and testing,19,56
+chiefland-police-department,Other,15,44
+rohnert-park-department-of-public-safety,Training and testing,27,82
+rohnert-park-department-of-public-safety,Not stated,6,18
+norton-police-department,Training and testing,18,56
+norton-police-department,Other,11,34
+norton-police-department,Call for service,3,9
+university-of-maryland-baltimore-umb,Other,96,97
+university-of-maryland-baltimore-umb,Not stated,3,3
+adams-county-sheriffs-office,Other,15,48
+adams-county-sheriffs-office,Training and testing,9,29
+adams-county-sheriffs-office,Not stated,4,13
+adams-county-sheriffs-office,Assisting another agency,2,6
+adams-county-sheriffs-office,Call for service,1,3
+isle-of-palms-police-department,Call for service,18,58
+isle-of-palms-police-department,Other,11,35
+isle-of-palms-police-department,Search,2,6
+gray-fire-rescue,Other,21,72
+gray-fire-rescue,Not stated,5,17
+gray-fire-rescue,Training and testing,3,10
+titusville-police-department,Other,21,81
+titusville-police-department,Training and testing,5,19
+lady-lake-police-department,Training and testing,18,82
+lady-lake-police-department,Call for service,4,18
+oklahoma-city-police-department-g47-beta,Training and testing,25,57
+oklahoma-city-police-department-g47-beta,Search,10,23
+oklahoma-city-police-department-g47-beta,Other,9,20
+terrebonne-parish-sheriff-s-office,Not stated,10,50
+terrebonne-parish-sheriff-s-office,Training and testing,6,30
+terrebonne-parish-sheriff-s-office,Other,3,15
+terrebonne-parish-sheriff-s-office,Call for service,1,5
+chicago-heights-police-department,Patrol support,17,89
+chicago-heights-police-department,Not stated,2,11
+aep-ed-tfs-telecom-apco,Not stated,18,100
+webster-parish-office-of-homeland-security,Other,16,94
+webster-parish-office-of-homeland-security,Training and testing,1,6
+nashville-fire-department,Training and testing,15,88
+nashville-fire-department,Other,2,12
+washington-county-so-md,Other,16,94
+washington-county-so-md,Training and testing,1,6
+providence-police-department,Call for service,9,53
+providence-police-department,Other,6,35
+providence-police-department,Search,2,12
+oklahoma-city-police-department,Training and testing,10,62
+oklahoma-city-police-department,Other,5,31
+oklahoma-city-police-department,Not stated,1,6
+lake-county-sheriff-s-office,Training and testing,13,87
+lake-county-sheriff-s-office,Other,2,13
+pasco-hernando-state-college,Not stated,15,100
+fayette-county-sheriff-s-office,Not stated,12,86
+fayette-county-sheriff-s-office,Traffic and crashes,2,14
+miami-beach-pd-g47-beta,Other,8,67
+miami-beach-pd-g47-beta,Call for service,3,25
+miami-beach-pd-g47-beta,Training and testing,1,8
+culpeper-police-department,Not stated,13,100
+systra-canada,Not stated,12,100
+arkansas-dot,Other,5,45
+arkansas-dot,Training and testing,5,45
+arkansas-dot,Not stated,1,9
+amarillo-police-department-g47-beta,Drone as first responder,8,80
+amarillo-police-department-g47-beta,Call for service,1,10
+amarillo-police-department-g47-beta,Not stated,1,10
+south-miami-police-department,Not stated,10,100
+dominion-energy-unmanned-systems-group,Not stated,10,100
+blm-nao-admin-rprs,Other,9,90
+blm-nao-admin-rprs,Not stated,1,10
+rutgers-university-police-department,Training and testing,7,70
+rutgers-university-police-department,Not stated,3,30
+new-market-police-department-virginia,Assisting another agency,9,90
+new-market-police-department-virginia,Training and testing,1,10
+aep-distribution-apco,Not stated,8,80
+aep-distribution-apco,Other,2,20
+galt-police-department,Call for service,21,88
+galt-police-department,Traffic and crashes,2,8
+galt-police-department,Other,1,4
+trial-fargo-police-department,Not stated,5,45
+trial-fargo-police-department,Call for service,4,36
+trial-fargo-police-department,Training and testing,2,18
+glendale-police-department-ca-trial,Call for service,1486,97
+glendale-police-department-ca-trial,Other,49,3
+anne-arundel-county-police,Other,765,38
+anne-arundel-county-police,Training and testing,585,29
+anne-arundel-county-police,Not stated,452,23
+anne-arundel-county-police,Call for service,86,4
+anne-arundel-county-police,Search,58,3
+anne-arundel-county-police,Traffic and crashes,42,2
+anne-arundel-county-police,Events,6,0
+anne-arundel-county-police,Assisting another agency,4,0
+anne-arundel-county-police,Patrol support,4,0
+bothell-police-department,Not stated,129,100
+chico-police-department,Other,477,80
+chico-police-department,Not stated,102,17
+chico-police-department,Call for service,14,2
+chico-police-department,Events,1,0
+chula-vista-police-department,Other,1757,50
+chula-vista-police-department,Call for service,1153,33
+chula-vista-police-department,Not stated,362,10
+chula-vista-police-department,Traffic and crashes,165,5
+chula-vista-police-department,Training and testing,48,1
+chula-vista-police-department,Search,24,1
+chula-vista-police-department,Events,16,0
+chula-vista-police-department,Patrol support,5,0
+chula-vista-police-department,Assisting another agency,3,0
+coachella-valley-rtic-coachella-valley-ca,Other,1621,67
+coachella-valley-rtic-coachella-valley-ca,Not stated,332,14
+coachella-valley-rtic-coachella-valley-ca,Call for service,312,13
+coachella-valley-rtic-coachella-valley-ca,Search,75,3
+coachella-valley-rtic-coachella-valley-ca,Traffic and crashes,72,3
+coachella-valley-rtic-coachella-valley-ca,Patrol support,17,1
+coachella-valley-rtic-coachella-valley-ca,Training and testing,1,0
+irvine-police-department,Not stated,2205,100
+king-county-sheriff-s-office,Not stated,556,100
+los-angeles-port-police,Not stated,854,68
+los-angeles-port-police,Other,373,29
+los-angeles-port-police,Training and testing,38,3
+los-altos-police-department,Other,18,67
+los-altos-police-department,Training and testing,7,26
+los-altos-police-department,Traffic and crashes,2,7
+lancaster-police-department,Not stated,844,100
+las-vegas-metropolitan-police-department,Not stated,26988,96
+las-vegas-metropolitan-police-department,Other,1073,4
+city-of-mankato,Other,162,98
+city-of-mankato,Not stated,4,2
+snohomish-county-sheriff-s-office,Other,802,42
+snohomish-county-sheriff-s-office,Training and testing,433,23
+snohomish-county-sheriff-s-office,Call for service,370,19
+snohomish-county-sheriff-s-office,Assisting another agency,237,12
+snohomish-county-sheriff-s-office,Traffic and crashes,47,2
+snohomish-county-sheriff-s-office,Patrol support,19,1
+snohomish-county-sheriff-s-office,Search,5,0
+sacramento-police-department,Other,858,80
+sacramento-police-department,Not stated,119,11
+sacramento-police-department,Call for service,47,4
+sacramento-police-department,Assisting another agency,21,2
+sacramento-police-department,Training and testing,12,1
+sacramento-police-department,Traffic and crashes,7,1
+sacramento-police-department,Search,5,0
+ventura-county-sheriff-s-office-emergency-services,Not stated,828,100
+westmont-police-department,Not stated,72,69
+westmont-police-department,Other,28,27
+westmont-police-department,Search,2,2
+westmont-police-department,Assisting another agency,2,2
+clovis-police-department,Call for service,1152,70
+clovis-police-department,Not stated,211,13
+clovis-police-department,Other,172,10
+clovis-police-department,Assisting another agency,49,3
+clovis-police-department,Traffic and crashes,46,3
+clovis-police-department,Search,17,1
+paradise-police-department,Not stated,102,96
+paradise-police-department,Other,4,4
+schenectady-police-department,Call for service,1521,73
+schenectady-police-department,Not stated,293,14
+schenectady-police-department,Other,112,5
+schenectady-police-department,Patrol support,90,4
+schenectady-police-department,Traffic and crashes,56,3
+schenectady-police-department,Search,9,0
+schenectady-police-department,Events,1,0
+brea-police-department,Call for service,1916,57
+brea-police-department,Training and testing,1134,33
+brea-police-department,Other,236,7
+brea-police-department,Not stated,69,2
+brea-police-department,Events,28,1
+brea-police-department,Assisting another agency,7,0
+glendale-police-department,Not stated,82,99
+glendale-police-department,Training and testing,1,1
+redondo-beach-police-department,Not stated,5701,100
+redondo-beach-police-department,Other,8,0
+summerville-police-department,Other,8,38
+summerville-police-department,Not stated,8,38
+summerville-police-department,Training and testing,5,24
+yonkers-police-department,Not stated,11,92
+yonkers-police-department,Other,1,8
+arlington-police-department,Call for service,473,78
+arlington-police-department,Not stated,130,22
+campbell-police-department,Call for service,1109,100
+fremont-police-and-fire,Call for service,123,100
+oswego-county-emergency-management,Call for service,889,87
+oswego-county-emergency-management,Not stated,138,13
+palm-springs-police-department,Call for service,200,95
+palm-springs-police-department,Not stated,11,5
+alameda-county-sheriff-s-office,Other,446,55
+alameda-county-sheriff-s-office,Not stated,293,36
+alameda-county-sheriff-s-office,Call for service,39,5
+alameda-county-sheriff-s-office,Traffic and crashes,17,2
+alameda-county-sheriff-s-office,Search,7,1
+alameda-county-sheriff-s-office,Patrol support,4,0
+alhambra-police-department,Other,2949,54
+alhambra-police-department,Not stated,2424,45
+alhambra-police-department,Traffic and crashes,28,1
+alhambra-police-department,Search,16,0
+alhambra-police-department,Call for service,8,0
+aurora-police-department,Not stated,3668,56
+aurora-police-department,Other,2438,37
+aurora-police-department,Call for service,410,6
+aurora-police-department,Traffic and crashes,34,1
+aurora-police-department,Assisting another agency,32,0
+aurora-police-department,Search,1,0
+azusa-police-department,Not stated,5707,100
+azusa-police-department,Other,1,0
+berkeley-police-department,Not stated,133,100
+buena-park-police-department,Other,821,67
+buena-park-police-department,Not stated,396,33
+buena-park-police-department,Call for service,1,0
+casa-grande-police-department,Other,417,37
+casa-grande-police-department,Call for service,347,30
+casa-grande-police-department,Not stated,346,30
+casa-grande-police-department,Assisting another agency,27,2
+casa-grande-police-department,Patrol support,4,0
+castle-rock-police-department,Not stated,771,49
+castle-rock-police-department,Other,704,45
+castle-rock-police-department,Call for service,90,6
+castle-rock-police-department,Training and testing,5,0
+the-colony-police-department,Not stated,375,64
+the-colony-police-department,Other,175,30
+the-colony-police-department,Call for service,25,4
+the-colony-police-department,Traffic and crashes,5,1
+the-colony-police-department,Assisting another agency,4,1
+conyers-police-department,Not stated,1660,78
+conyers-police-department,Other,250,12
+conyers-police-department,Call for service,176,8
+conyers-police-department,Traffic and crashes,27,1
+conyers-police-department,Training and testing,4,0
+conyers-police-department,Search,1,0
+cottonwood-police-department,Not stated,894,100
+dekalb-county-police-department,Not stated,1406,62
+dekalb-county-police-department,Other,769,34
+dekalb-county-police-department,Traffic and crashes,52,2
+dekalb-county-police-department,Call for service,32,1
+dekalb-county-police-department,Search,2,0
+dunwoody-police-department,Not stated,1120,94
+dunwoody-police-department,Other,53,4
+dunwoody-police-department,Traffic and crashes,7,1
+dunwoody-police-department,Call for service,6,1
+dutchess-county-sheriff-s-office,Not stated,111,97
+dutchess-county-sheriff-s-office,Other,2,2
+dutchess-county-sheriff-s-office,Call for service,2,2
+edinburg-police-department,Other,1421,59
+edinburg-police-department,Not stated,723,30
+edinburg-police-department,Call for service,256,11
+edinburg-police-department,Training and testing,11,0
+edinburg-police-department,Events,1,0
+el-segundo-police-department,Not stated,1090,75
+el-segundo-police-department,Other,355,25
+elizabethtown-police-department,Other,431,41
+elizabethtown-police-department,Not stated,315,30
+elizabethtown-police-department,Call for service,167,16
+elizabethtown-police-department,Traffic and crashes,98,9
+elizabethtown-police-department,Assisting another agency,35,3
+elizabethtown-police-department,Events,14,1
+elizabethtown-police-department,Search,4,0
+elk-grove-police-department,Other,7798,71
+elk-grove-police-department,Not stated,3232,29
+elk-grove-police-department,Search,19,0
+elm-ridge-police-department,Not stated,118,98
+elm-ridge-police-department,Other,2,2
+emporia-police-department,Not stated,30,64
+emporia-police-department,Other,8,17
+emporia-police-department,Call for service,7,15
+emporia-police-department,Traffic and crashes,2,4
+farmers-branch-police-department,Not stated,476,57
+farmers-branch-police-department,Other,346,41
+farmers-branch-police-department,Call for service,11,1
+farmers-branch-police-department,Traffic and crashes,4,0
+fort-worth-police-department,Not stated,423,60
+fort-worth-police-department,Other,159,22
+fort-worth-police-department,Call for service,127,18
+fulton-county-sheriff-s-office,Not stated,424,100
+galveston-police-department,Not stated,261,56
+galveston-police-department,Other,201,44
+georgia-tech-police-department,Not stated,260,75
+georgia-tech-police-department,Other,86,25
+gilbert-police-department,Not stated,358,90
+gilbert-police-department,Other,38,10
+hamilton-county-sheriff-s-office,Not stated,1322,88
+hamilton-county-sheriff-s-office,Other,173,12
+harvey-police-department,Not stated,580,71
+harvey-police-department,Other,236,29
+hawthorne-police-department,Not stated,3999,83
+hawthorne-police-department,Other,811,17
+hemet-police-department,Not stated,1234,60
+hemet-police-department,Other,595,29
+hemet-police-department,Call for service,192,9
+hemet-police-department,Traffic and crashes,21,1
+hemet-police-department,Search,4,0
+hempstead-police-department,Not stated,1319,79
+hempstead-police-department,Other,255,15
+hempstead-police-department,Call for service,88,5
+hempstead-police-department,Traffic and crashes,13,1
+hempstead-police-department,Search,1,0
+humble-police-department,Not stated,963,60
+humble-police-department,Other,383,24
+humble-police-department,Call for service,233,15
+humble-police-department,Traffic and crashes,21,1
+humble-police-department,Search,4,0
+las-cruces-police-department,Other,1842,53
+las-cruces-police-department,Not stated,870,25
+las-cruces-police-department,Call for service,629,18
+las-cruces-police-department,Traffic and crashes,58,2
+las-cruces-police-department,Assisting another agency,39,1
+las-cruces-police-department,Search,12,0
+mansfield-police-department,Not stated,868,60
+mansfield-police-department,Call for service,522,36
+mansfield-police-department,Other,46,3
+mesa-police-department,Not stated,2490,66
+mesa-police-department,Other,1264,34
+midwest-city-police-department,Not stated,765,56
+midwest-city-police-department,Other,512,37
+midwest-city-police-department,Call for service,87,6
+midwest-city-police-department,Traffic and crashes,8,1
+midwest-city-police-department,Events,2,0
+mooresville-police-department,Other,674,43
+mooresville-police-department,Not stated,477,30
+mooresville-police-department,Call for service,260,17
+mooresville-police-department,Traffic and crashes,102,6
+mooresville-police-department,Patrol support,29,2
+mooresville-police-department,Assisting another agency,19,1
+mooresville-police-department,Search,12,1
+oak-brook-police-department,Not stated,1786,100
+peoria-police-department,Other,1432,53
+peoria-police-department,Not stated,1201,44
+peoria-police-department,Call for service,69,3
+perth-amboy-police-department,Not stated,1965,87
+perth-amboy-police-department,Other,243,11
+perth-amboy-police-department,Call for service,39,2
+prosper-police-department,Not stated,1517,51
+prosper-police-department,Other,1432,48
+prosper-police-department,Call for service,11,0
+prosper-police-department,Training and testing,2,0
+riverside-county-sheriff-s-office,Not stated,1496,99
+riverside-county-sheriff-s-office,Other,8,1
+roanoke-police-department,Not stated,665,71
+roanoke-police-department,Other,269,29
+roanoke-police-department,Call for service,1,0
+san-angelo-police-department,Other,1039,55
+san-angelo-police-department,Not stated,558,29
+san-angelo-police-department,Call for service,207,11
+san-angelo-police-department,Traffic and crashes,84,4
+san-angelo-police-department,Search,12,1
+san-angelo-police-department,Events,2,0
+san-rafael-police-department,Other,1114,68
+san-rafael-police-department,Not stated,472,29
+san-rafael-police-department,Call for service,33,2
+san-rafael-police-department,Training and testing,8,0
+sansom-park-police-department,Not stated,207,90
+sansom-park-police-department,Other,19,8
+sansom-park-police-department,Call for service,4,2
+sansom-park-police-department,Assisting another agency,1,0
+scottsdale-police-department,Not stated,2374,81
+scottsdale-police-department,Other,562,19
+show-low-police-department,Not stated,333,78
+show-low-police-department,Other,91,21
+show-low-police-department,Call for service,3,1
+south-bend-police-department,Other,1368,47
+south-bend-police-department,Not stated,941,32
+south-bend-police-department,Call for service,598,21
+south-bend-police-department,Training and testing,2,0
+southern-illinois-university-police-department,Not stated,607,66
+southern-illinois-university-police-department,Other,245,27
+southern-illinois-university-police-department,Traffic and crashes,28,3
+southern-illinois-university-police-department,Call for service,22,2
+southern-illinois-university-police-department,Training and testing,13,1
+southington-police-department,Other,133,72
+southington-police-department,Not stated,51,28
+suisun-city-police-department,Not stated,633,100
+temple-police-department,Other,406,73
+temple-police-department,Not stated,153,27
+toledo-police-department,Other,2791,82
+toledo-police-department,Not stated,614,18
+university-of-st-thomas-police-department,Not stated,19,100
+washoe-county-sheriff-s-office,Not stated,1332,54
+washoe-county-sheriff-s-office,Other,1124,46
+medford-police-department,Call for service,166,55
+medford-police-department,Traffic and crashes,64,21
+medford-police-department,Other,51,17
+medford-police-department,Assisting another agency,14,5
+medford-police-department,Search,6,2
+roselle-police-department,Other,42,29
+roselle-police-department,Training and testing,39,27
+roselle-police-department,Search,29,20
+roselle-police-department,Events,19,13
+roselle-police-department,Call for service,13,9
+roselle-police-department,Traffic and crashes,1,1
+scott-county-sheriff-s-office,Other,305,83
+scott-county-sheriff-s-office,Not stated,41,11
+scott-county-sheriff-s-office,Events,9,2
+scott-county-sheriff-s-office,Training and testing,7,2
+scott-county-sheriff-s-office,Search,2,1
+scott-county-sheriff-s-office,Call for service,1,0
+scott-county-sheriff-s-office,Patrol support,1,0
+yuma-police-department,Other,130,98
+yuma-police-department,Call for service,1,1
+yuma-police-department,Training and testing,1,1
+yuma-police-department,Patrol support,1,1
+san-francisco-police-department,Call for service,9587,77
+san-francisco-police-department,Other,2907,23
+san-francisco-police-department,Traffic and crashes,13,0
+san-francisco-police-department,Search,7,0
+san-francisco-police-department,Not stated,3,0
+san-francisco-police-department,Events,3,0
+san-francisco-police-department,Assisting another agency,1,0
