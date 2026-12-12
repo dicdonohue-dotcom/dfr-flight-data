@@ -1,0 +1,749 @@
+slug,call_type,missions
+ArlingtonTX,Training Flight,1125
+ArlingtonTX,Investigation,118
+ArlingtonTX,Disturbance,60
+ArlingtonTX,Suspicious Person/Vehicle/Package,35
+ArlingtonTX,Vehicle Collision,31
+ArlingtonTX,Assist FD,24
+ArlingtonTX,Welfare Check,14
+ArlingtonTX,Install Validation Flight,11
+ArlingtonTX,Missing Person,11
+ArlingtonTX,Burglary (all types),11
+ArlingtonTX,Shooting,10
+ArlingtonTX,Suspicious Person,6
+ArlingtonTX,Assault,4
+ArlingtonTX,Box Response,4
+ArlingtonTX,Assist Officer,3
+ArlingtonTX,Assist Traffic,3
+ArlingtonTX,Assist Motorist,2
+ArlingtonTX,Light Box Response,1
+ArlingtonTX,Open Door/Window,1
+carltonpdor,Pre-Shift Check,22
+carltonpdor,Firework Violation,3
+carltonpdor,Missing Person,3
+carltonpdor,Assist Outside Agency,2
+carltonpdor,Search and Rescue,1
+ChattanoogaTN,Suspicious Activity/Vehicle/Person,137
+ChattanoogaTN,Disorder,60
+ChattanoogaTN,Assault,32
+ChattanoogaTN,Back Other Agency / 479,30
+ChattanoogaTN,Unknown Trouble,27
+ChattanoogaTN,TEST,25
+ChattanoogaTN,Traffic Stop,19
+ChattanoogaTN,Motor Vehicle Crash,17
+ChattanoogaTN,Arrest Warrant,15
+ChattanoogaTN,Other - Miscellaneous,12
+ChattanoogaTN,Fight,11
+ChattanoogaTN,Fire,9
+ChattanoogaTN,Search Warrant,8
+ChattanoogaTN,Disorder With a Weapon,7
+ChattanoogaTN,Assault - Domestic,7
+ChattanoogaTN,Shots Fired,6
+ChattanoogaTN,Auto Theft,5
+ChattanoogaTN,Mental Health / Psychiatric Emergency,5
+ChattanoogaTN,Disorder - Domestic,5
+ChattanoogaTN,Pursuit - Vehicle,5
+ChattanoogaTN,Warrant Service,4
+ChattanoogaTN,Narcotics Violation,4
+ChattanoogaTN,Stolen Vehicle,4
+ChattanoogaTN,Burglary In Progress,3
+ChattanoogaTN,Unknown 911,3
+ChattanoogaTN,Unconscious Person,3
+ChattanoogaTN,Open Door / Window,3
+ChattanoogaTN,Suicide Attempt,3
+ChattanoogaTN,Alarm - Business,2
+ChattanoogaTN,Animal Call,2
+ChattanoogaTN,Armed Non-Threatening,2
+ChattanoogaTN,Pursuit - Foot,2
+ChattanoogaTN,Training,2
+ChattanoogaTN,Pedestrian Struck,2
+ChattanoogaTN,Missing Endangered,2
+ChattanoogaTN,Check for Hazard,2
+ChattanoogaTN,Disorder Prevention,2
+ChattanoogaTN,Shooting,2
+ChattanoogaTN,SWAT,2
+ChattanoogaTN,Robbery - Person/Individual,1
+ChattanoogaTN,BOLO,1
+ChattanoogaTN,Missing Juvenile,1
+ChattanoogaTN,Home Invasion,1
+ChattanoogaTN,Intoxicated Person,1
+ChattanoogaTN,Wellbeing Check,1
+ChattanoogaTN,Traumatic Injury,1
+ChattanoogaTN,Drug Overdose,1
+ChattanoogaTN,Theft,1
+ChattanoogaTN,Assault in Progress,1
+ChattanoogaTN,Alarm - Residence,1
+ChattanoogaTN,Stabbing,1
+ChattanoogaTN,Auto Improperly Parked,1
+ChattanoogaTN,Auto Broken Down,1
+ChattanoogaTN,Shoplifter,1
+clovisca,DIST – Disturbance,227
+clovisca,SUSP – Suspicious Subject,164
+clovisca,PTS – Petty Theft Shoplifting,132
+clovisca,SUSACT – Suspicious Activity,114
+clovisca,DOMDST – Domestic Disturbance,113
+clovisca,UNWANT - Unwanted,111
+clovisca,CKWEL - Check on Welfare,109
+clovisca,Welfare & Psychiatric Evaluation,45
+clovisca,OCJ - Out of Control Juvenile,40
+clovisca,FIRE – Fire,38
+clovisca,INJV – Injury Vehicle Accident,30
+clovisca,SUSVEH – Suspicious Vehicle,30
+clovisca,PT - Petty Theft,23
+clovisca,Information,22
+clovisca,RKV – Reckless Vehicle,17
+clovisca,MC – Missing Child/Senile Adult,17
+clovisca,WANT - Wanted Person,14
+clovisca,HLDBA – Hold-Up Alarm,13
+clovisca,BOMBT – Bomb Threat,13
+clovisca,BATT - Battery,12
+clovisca,Other,11
+clovisca,OTHERA – Other Agency Assist,11
+clovisca,RBURG – Residential Burglary,10
+clovisca,GTA – Grand Theft Auto,10
+clovisca,ROVOL - Restraining Order Violation,10
+clovisca,SEXOFF - Sex Offense,10
+clovisca,TRESP - Trespassing,10
+clovisca,SS - Subject Stop,9
+clovisca,PBA – Panic Burglary Alarm,8
+clovisca,INJP – Injured Person,8
+clovisca,NINJV-NON INJURY ACCIDENT,8
+clovisca,BRANDF – Brandish Firearm,7
+clovisca,Disturbance Person,5
+clovisca,Unknown Problem Suspicious Person,5
+clovisca,HRV- HIT AND RUN,5
+clovisca,911 - Unknown Emergency,5
+clovisca,VANDAL - Vandalism,4
+clovisca,MENTAL – Mentally Unstable Subject,4
+clovisca,V - Vehicle Stop,4
+clovisca,PUBHZD -  Public Hazard,4
+clovisca,LPR - Stolen Vehicle,4
+clovisca,DUI – Driving Under the Influence,3
+clovisca,VBURG – Vehicle Burglary,3
+clovisca,SHOTS – Shots Fired,3
+clovisca,VP – Vehicle Pursuit,3
+clovisca,SEARCH – Search Warrant,3
+clovisca,PROWL – Prowler,3
+clovisca,ANIMAL - Animal Complaint,3
+clovisca,CHLDA - Child Abuse,2
+clovisca,SBA - Silent Alarm,2
+clovisca,ABA - Audible Alarm,2
+clovisca,Domestic Violence Welfare Check,1
+clovisca,PC - Patrol Check,1
+clovisca,PROBS - Probation,1
+clovisca,AROB – Armed Robbery,1
+clovisca,SUIC – Suicide,1
+clovisca,ADW – Assault Deadly Weapon,1
+clovisca,BRAND - BRANDISH WEAPON (NOT FIREARM),1
+clovisca,CITAST - Citizen Assist,1
+ElktonMD,Welfare Check,53
+ElktonMD,Disturbance,42
+ElktonMD,Trespassing,35
+ElktonMD,Traffic Complaint,28
+ElktonMD,Theft,25
+ElktonMD,Family Altercation,23
+ElktonMD,Assault,21
+ElktonMD,Suspicious Person,20
+ElktonMD,Alarm,19
+ElktonMD,Wanted Person,17
+ElktonMD,Traffic Collision,15
+ElktonMD,Assist Fire/EMS,12
+ElktonMD,Demonstration / Event,11
+ElktonMD,Burglary,9
+ElktonMD,Missing Person / Runaway,6
+ElktonMD,Overdose,2
+ElktonMD,Violation of Order,2
+ElktonMD,Fleeing,1
+FrederickMD,Patrol,119
+FrederickMD,Assist Other Agency (Specify in Notes),1
+georgetownky,Information,6
+georgetownky,Unknown Problem Suspicious Person,2
+georgetownky,Welfare & Psychiatric Evaluation,1
+gilroypdca,Disturbance Person,29
+gilroypdca,Unknown Problem Suspicious Person,28
+gilroypdca,Domestic Violence Welfare Check,19
+gilroypdca,Roadlaws,16
+gilroypdca,Felony Vehicle,11
+gilroypdca,Assault,8
+gilroypdca,Traffic Collision,8
+gilroypdca,Arson/Fire,7
+gilroypdca,Person Down,4
+gilroypdca,Road Hazard/Road Blocked,4
+gilroypdca,TRO Violation,3
+gilroypdca,Theft,3
+gilroypdca,Sex Crime,3
+gilroypdca,Person w/ Weapon,3
+gilroypdca,Welfare & Psychiatric Evaluation,2
+gilroypdca,Shooting,2
+gilroypdca,Missing Person,2
+gilroypdca,Fleeing Suspect,1
+GreenwoodVillageCO,DETAIL,40
+GreenwoodVillageCO,ACCIDENT PROPERTY ,15
+GreenwoodVillageCO,UNWANTED PARTY,11
+GreenwoodVillageCO, SUSPICIOUS PERSON,10
+GreenwoodVillageCO,TRAFFIC STOP,9
+GreenwoodVillageCO,SUSPICIOUS VEHICLE,9
+GreenwoodVillageCO, WELFARE CHECK,9
+GreenwoodVillageCO,TRAFFIC COMPLAINT,8
+GreenwoodVillageCO,TRAFFIC HAZARD,8
+GreenwoodVillageCO,WELFARE CHECK,8
+GreenwoodVillageCO,ACCIDENT UNKNOWN,7
+GreenwoodVillageCO,OTHER - CFS,7
+GreenwoodVillageCO,CITIZEN ASSIST,6
+GreenwoodVillageCO,ALARM RESIDENTIAL,6
+GreenwoodVillageCO,SHOPLIFTING-1 IN PROGRESS,6
+GreenwoodVillageCO,INFORMATION,5
+GreenwoodVillageCO,UNKNOWN TROUBLE,5
+GreenwoodVillageCO,SUSPICIOUS INCIDENT,5
+GreenwoodVillageCO,ACCIDENT INJURY,5
+GreenwoodVillageCO,HOMELESS ENCAMPMENT,4
+GreenwoodVillageCO,JUVENILE ACTIVITY,4
+GreenwoodVillageCO,PROTESTER,4
+GreenwoodVillageCO,SHOPLIFTING-2 JUST OCCURRED,4
+GreenwoodVillageCO,SUSPICIOUS PERSON,4
+GreenwoodVillageCO,STABBING-1 IN PROGRESS,4
+GreenwoodVillageCO,DISTURBANCE-1 IN PROGRESS,3
+GreenwoodVillageCO, SHOPLIFTING-2 JUST OCCURRED,3
+GreenwoodVillageCO,HARRASSMENT-1 IN PROGRESS,3
+GreenwoodVillageCO,ACCIDENT HIT & RUN,3
+GreenwoodVillageCO,EBIKE,3
+GreenwoodVillageCO,DISTURBANCE VERBAL,3
+GreenwoodVillageCO,ANIMAL CALL,3
+GreenwoodVillageCO,ADMIN,3
+GreenwoodVillageCO,ALARM BUSINESS,2
+GreenwoodVillageCO,ASSIST TO FIRE,2
+GreenwoodVillageCO,ELUDING,2
+GreenwoodVillageCO,ASSIST TO OTHER AGENCY,2
+GreenwoodVillageCO,ALPR HIT,2
+GreenwoodVillageCO,MISSING CHILD,2
+GreenwoodVillageCO,SHOTS FIRED,2
+GreenwoodVillageCO, DRUG ACTIVITY,1
+GreenwoodVillageCO, ALARM BUSINESS HOLD UP,1
+GreenwoodVillageCO,CONCERT,1
+GreenwoodVillageCO, BURGLARY-1 IN PROGRESS,1
+GreenwoodVillageCO,MENACING-1 IN PROGRESS,1
+GreenwoodVillageCO,WARRANT,1
+GreenwoodVillageCO,PARKING VIOLATION,1
+GreenwoodVillageCO,911 HANG UP,1
+GreenwoodVillageCO, INDECENT EXPOSURE,1
+GreenwoodVillageCO, DISTURBANCE VERBAL,1
+GreenwoodVillageCO,MEDICAL ASSIST,1
+GreenwoodVillageCO,BOMB THREAT / DEVICE,1
+GreenwoodVillageCO,ALARM BUSINESS PANIC,1
+GreenwoodVillageCO,MENACING-2 JUST OCCURRED,1
+GreenwoodVillageCO,CIVIL MATTER/STANDBY,1
+GreenwoodVillageCO,DISTURBANCE-2 JUST OCCURRED,1
+GreenwoodVillageCO,ORDINANCE VIOLATION,1
+GreenwoodVillageCO,BURGLARY-1 IN PROGRESS,1
+HancockIn,Training Flight,108
+HancockIn,Motor Vehicle Crash,12
+HancockIn,Information,6
+HancockIn,Traffic Hazard,6
+HancockIn,Test / Repair Flight,5
+HancockIn,Vehicle Pursuit,4
+HancockIn,Suspicious Person,3
+HancockIn,Welfare Check,3
+HancockIn,Suspicious Vehicle,3
+HancockIn,Burglary,3
+HancockIn,Wanted Person,2
+HancockIn,Mental Emotional,2
+HancockIn,Disturbance ,2
+HancockIn,Unknown Problem,2
+HancockIn,Structure Fire,1
+HancockIn,Medical Issue,1
+HancockIn,Missing Person,1
+hanfordpdca,DISTURBANCE,44
+hanfordpdca,SUSPICIOUS PERSON,36
+hanfordpdca,HOMELESS/VAGRANT PROBLEM,31
+hanfordpdca,BURGLAR ALARM,29
+hanfordpdca,CHECK THE WELFARE,17
+hanfordpdca,TRAFFIC STOP,13
+hanfordpdca,OTHER  / LAW,13
+hanfordpdca,TRAFFIC ACCIDENT,12
+hanfordpdca,SUSPICIOUS VEHICLE,8
+hanfordpdca,UNWANTED PERSON,7
+hanfordpdca,RECKLESS VEHICLE,6
+hanfordpdca,PETTY THEFT,5
+hanfordpdca,MISSING PERSON,5
+hanfordpdca,OTHER / FIRE,4
+hanfordpdca,BURGLARY,4
+hanfordpdca,GRAND THEFT,4
+hanfordpdca,ANIMAL PROBLEM,4
+hanfordpdca,DUI,3
+hanfordpdca,911 HANGUP,3
+hanfordpdca,VANDALISM,3
+hanfordpdca,ROBBERY,3
+hanfordpdca,ROAD HAZARD,2
+hanfordpdca,FLOCK CAMERA RESPONSE,2
+hanfordpdca,FIREWORKS,2
+hanfordpdca,TRESSPASSING,2
+hanfordpdca,RAIL ROAD ARMS MALFUNCTION,2
+hanfordpdca,FIRE,1
+hanfordpdca,OUT OF CONTROL PERSON,1
+hanfordpdca,ABOUNDED VEHICLE,1
+hanfordpdca,LOUD MUSIC/PARTY,1
+hanfordpdca,BRANDISHING REPORT,1
+hanfordpdca,BATTERY,1
+hanfordpdca,DRUNK IN PUBLIC,1
+hanfordpdca,ILLEGAL DUMPING,1
+hanfordpdca,SHOTS HEARD,1
+hanfordpdca,JUVENILE PROBLEM,1
+hanfordpdca,Wanted Person,1
+HattiesburgMs,Information,63
+HattiesburgMs,Unknown Problem Suspicious Person,8
+HattiesburgMs,Disturbance Person,3
+HattiesburgMs,Minor Injury Traffic Collision,1
+hillsboroughca,Alarm Activation,13
+hillsboroughca,Suspicious Person,10
+hillsboroughca,Traffic Stop ,4
+hillsboroughca,Medical Call,4
+hillsboroughca,Information,4
+hillsboroughca,Traffic Collision,3
+hillsboroughca,Disturbance,2
+hillsboroughca,Mutual Aid,2
+hillsboroughca,Event Security,1
+hillsboroughca,911 ,1
+JeffersonCityMO,Training,117
+JeffersonCityMO,Felony Case,60
+JeffersonCityMO,Suspicious Activity,47
+JeffersonCityMO,Special Event,29
+JeffersonCityMO,Missing Person,25
+JeffersonCityMO,Traffic Hazard/Crash,8
+JeffersonCityMO,Misdemeanor Case,6
+JeffersonCityMO,Assist Fire,2
+laredotx,Information,83
+laredotx,Assault,17
+laredotx,Motor Vehicle Accident,3
+laredotx,Welfare & Psychiatric Evaluation,1
+laredotx,Person Down/Injured Person,1
+monroepdla,Disturbance,9
+monroepdla,Investigation,9
+monroepdla,Disturbance Person,7
+monroepdla,Unknown Problem Suspicious Person,6
+monroepdla,Trespassing,4
+monroepdla,Parade,3
+monroepdla,911 Call,3
+monroepdla,Welfare & Psychiatric Evaluation,2
+monroepdla,Information,2
+monroepdla,Suspicious Vehicle,2
+monroepdla,Traffic,2
+monroepdla,Suspicious Person,2
+monroepdla,Missing Person,1
+monroepdla,Public Assist,1
+monroepdla,Minor Injury/No Injury Traffic Collision,1
+monroepdla,Theft,1
+monroepdla,Serious Injury/Fatal Traffic Collision,1
+Morristown TN Fire,Training - HAZMAT,2
+OrlandParkIL,Training Mission,241
+OrlandParkIL,Retail Theft,37
+OrlandParkIL,Suspicious Person,33
+OrlandParkIL,Crash ,18
+OrlandParkIL,Check Well-Being,16
+OrlandParkIL,Missing Person,12
+OrlandParkIL,Assist Other Agency,7
+OrlandParkIL,Assist Fire Department,6
+OrlandParkIL,Fight,5
+OrlandParkIL,Suicidal Subject,4
+OrlandParkIL,CDP,2
+OrlandParkIL,Theft,2
+OuachitaLA,Fire,1
+paradisepdca,ANIMAL,1
+paradisepdca,ALRES,1
+paradisepdca,SUSCIRC,1
+paradisepdca,ACCNO,1
+paradisepdca,WC,1
+paradisepdca,HZTRF,1
+PasoRoblesCA,Suspicious Person,42
+PasoRoblesCA,Transient Related,33
+PasoRoblesCA,Smoke Check,16
+PasoRoblesCA,Suspect Apprehension,9
+PasoRoblesCA,Traffic Collision,9
+PasoRoblesCA,Alarm Call,9
+PasoRoblesCA,Missing Person,7
+PasoRoblesCA,Juvenile Call,7
+PasoRoblesCA,Shoplifting,6
+PasoRoblesCA,Stolen Vehicle,4
+PasoRoblesCA,Traffic Stop,4
+PasoRoblesCA,Vehicle Fire,4
+PasoRoblesCA,Roadway Hazard,4
+PasoRoblesCA,Response handled by DFR only,3
+PasoRoblesCA,Burglary,3
+PasoRoblesCA,Fatality,3
+PasoRoblesCA,Suspicious Vehicle,3
+PasoRoblesCA,Structure Fire,2
+PasoRoblesCA,Vegetation Fire,2
+PasoRoblesCA,Public Intoxication,2
+PasoRoblesCA,DUI,1
+PasoRoblesCA,Parking Complaint,1
+PasoRoblesCA,Reported fight in progress,1
+PasoRoblesCA,Rescue,1
+Pomona,Other-,169
+Pomona,Transient Problem-,124
+Pomona,927C,106
+Pomona,DV,90
+Pomona,925- Suspicious Person,80
+Pomona,T/C- Traffic Collision,68
+Pomona,415F- Disturbance Fight,61
+Pomona,415 Unknown trouble,57
+Pomona,Man Down,53
+Pomona,415- Fireworks,49
+Pomona,925A- Suspicious Vehicle,48
+Pomona,test flight ,44
+Pomona,904- Fire,43
+Pomona,415- Unknown Disturbance,39
+Pomona,602L- Trespassing,39
+Pomona,Fire Dept Assist,34
+Pomona,Man w/a Gun,30
+Pomona,Man w/a Knife,27
+Pomona,LPR,26
+Pomona,314- Indecent Exposure,25
+Pomona,415- Family,25
+Pomona,242-Battery,23
+Pomona,505- High rate of speed vehicle,22
+Pomona,211- Robbery,22
+Pomona,H&S- Drug Call,20
+Pomona,Traffic Stop ,18
+Pomona,GTA- Grand Theft Auto,18
+Pomona,AOA- Assist other Agency,17
+Pomona,484- Petty Theft,13
+Pomona,459R- Residential Burglary,13
+Pomona,245- Assault With a Deadly Weapon,13
+Pomona,Traffic Hazard,12
+Pomona,DUI,11
+Pomona,594- Vandalism,11
+Pomona,459C- Commercial Burglary,11
+Pomona,647B- Prostitution,8
+Pomona,487- Grand Theft,6
+Pomona,Ascertain Code4,6
+Pomona,923- Shots heard,5
+Pomona,Extra Patrol,5
+Pomona,647A- Lewd Acts,4
+Pomona,647F- Public Intoxication Person,4
+Pomona,Incomplete 911,3
+Pomona,906- Officer need help,2
+Pomona,Missing Person,2
+Pomona,Train vs Ped,1
+PuebloCO,"ShotSpotter, drive by no injury",181
+PuebloCO,"Proactive, Information, Intel, suspicious",178
+PuebloCO,Weapons no injury,177
+PuebloCO,PERS assault/kidnapping/robbery/homicide,117
+PuebloCO,Other,115
+PuebloCO,PROP arson/burg/theft/MVT/trespass,110
+PuebloCO,"Disorderly, disturbance, riot",82
+PuebloCO,DV-family ROV/stalking/threat/harass,65
+PuebloCO,"TRAFFIC offense, DUI, hit-and-run",53
+PuebloCO,"Property- damage, burg, arson",48
+PuebloCO,"FIRE, EMS, Agency assist",39
+PuebloCO,"MUNI welfare, loitering, trespass vacant",21
+PuebloCO,"warrant, fugitive",20
+PuebloCO,"Mental, welfare check, missing adult",16
+PuebloCO,"Pursuit, officer involved (cover)",14
+PuebloCO,SEX indecent/lewd/pornography/obscenity,6
+PuebloCO,CODE illegal dumping/littering/nuisance,2
+PuebloCO,"Animal offenses, cruelty and neglect",2
+queencreekaz,Missing Person,191
+queencreekaz,Juveniles Disturbing,148
+queencreekaz,Traffic Incident,116
+queencreekaz,Welfare Check,84
+queencreekaz,Family Fight,81
+queencreekaz,Agency Assist,76
+queencreekaz,Subjects Disturbing,73
+queencreekaz,Unknown Trouble-Wireless,71
+queencreekaz,Crime Prevention,50
+queencreekaz,Accident,50
+queencreekaz,Suspicious Activity,49
+queencreekaz,Burglary Alarm,46
+queencreekaz,Suspicious Person,41
+queencreekaz,DUI,37
+queencreekaz,Traffic Stop,35
+queencreekaz,Trespassing,30
+queencreekaz,Accident-Hit & Run,28
+queencreekaz,Overwatch - Traffic Stop,27
+queencreekaz,Suicidal Threats/Attempt,26
+queencreekaz,Shoplifting,21
+queencreekaz,Community Event,20
+queencreekaz,Burglary-Residential,19
+queencreekaz,Fight,18
+queencreekaz,Suspicious Vehicle,16
+queencreekaz,Shots Fired,13
+queencreekaz,Accident-Injury,12
+queencreekaz,Stolen Vehicle,11
+queencreekaz,Overwatch - Field Contact,10
+queencreekaz,Warrant/Case Service,9
+queencreekaz,Threats,8
+queencreekaz,Assault,8
+queencreekaz,Subject w/ Gun,8
+queencreekaz,Subject with gun,8
+queencreekaz,Noise Disturbance,6
+queencreekaz,Information Received,6
+queencreekaz,Minor Injury Traffic Collision,5
+queencreekaz,Welfare & Psychiatric Evaluation,5
+queencreekaz,Motor Assist,5
+queencreekaz,Disturbance Person,5
+queencreekaz,Criminal Damage,5
+queencreekaz,Domestic Violence Welfare Check,5
+queencreekaz,OOP Violation/Service,5
+queencreekaz,Indecent Exposure,4
+queencreekaz,Panic Alarm,4
+queencreekaz,Warrant Arrest,4
+queencreekaz,Child Contact/Abduction,4
+queencreekaz,Burglary-Vehicle,3
+queencreekaz,Unknown Trouble,3
+queencreekaz,Assault Deadly Weapon,3
+queencreekaz,City Code Violation,3
+queencreekaz,Burglary-Commercial,3
+queencreekaz,Sexual Assault,2
+queencreekaz,Strong Arm Robbery,2
+queencreekaz,Theft-Vehicle,2
+queencreekaz,Off Duty Job,2
+queencreekaz,Road Rage,2
+queencreekaz,Kidnapping,2
+queencreekaz,Animal Cruelty,2
+queencreekaz,call for service - no report,1
+queencreekaz,Shooting,1
+queencreekaz,Suicide,1
+queencreekaz,Shoplifting-Minor,1
+queencreekaz,Person Down,1
+queencreekaz,GO - Felony,1
+queencreekaz,Accident-Hit & Run/Injury,1
+queencreekaz,Traffic Control,1
+queencreekaz,MHD Service,1
+queencreekaz,Armed Robbery Alarm,1
+queencreekaz,Dog Bite,1
+queencreekaz,Neighbor Trouble,1
+queencreekaz,Drugs,1
+renopdnv,Trespassing or Unwanted Subject,165
+renopdnv,Family Disturbance,131
+renopdnv,Assisted as Cover Officer,123
+renopdnv,Suspicious Person,94
+renopdnv,Trouble Unknown,86
+renopdnv,Fight,62
+renopdnv,Unwanted Person,61
+renopdnv,Traffic collision,57
+renopdnv,ADW,47
+renopdnv,Suspicious Circumstances,40
+renopdnv,Welfare Check,39
+renopdnv,Alarm,38
+renopdnv,Suspicious Vehicle,27
+renopdnv,Larceny,26
+renopdnv,Juvenile Disturbance,25
+renopdnv,Burglary Residential,21
+renopdnv,Outside Agency Assist,21
+renopdnv,Outside - Fire,19
+renopdnv,Traffic Problem,19
+renopdnv,Assault or Battery in Progress,17
+renopdnv,Destruction of Property,16
+renopdnv,Grand Theft Auto,15
+renopdnv,Missing Person or Runaway Investigation,15
+renopdnv,Shots,15
+renopdnv,Reckless Driver,14
+renopdnv,Party or Nuisance Disturbance,14
+renopdnv,Sex Offense Investigation,12
+renopdnv,DUI,11
+renopdnv,Child (lost or found),11
+renopdnv,Traffic Stop Assist,10
+renopdnv,Robbery,10
+renopdnv,Stalled Vehicle,10
+renopdnv,Drag Racing,9
+renopdnv,Parking Problem,9
+renopdnv,BDW,8
+renopdnv,Burglary Vehicle,7
+renopdnv,Burglary Commercial,7
+renopdnv,Runaway Juvenile,5
+renopdnv,Brush Fire,4
+renopdnv,Abandoned Vehicle,3
+renopdnv,Structure Fire,3
+renopdnv,Gun,3
+renopdnv,Drunk,3
+renopdnv,Surveillance,2
+renopdnv,Explosion,2
+renopdnv,E-Bike or E-Scooter Related Incident,2
+renopdnv,Foot Pursuit Assist,2
+renopdnv,Subject Stop,1
+renopdnv,Pursuit,1
+renopdnv,Prowler,1
+renopdnv,Suspicious Package/Explosion,1
+RockwallTX,Extra Patrol,69
+RockwallTX,TEST FLIGHT,43
+RockwallTX,Suspicious Person/Vehicle,6
+RockwallTX,Stabbing,6
+RockwallTX,Shots Fired,4
+RockwallTX,Runaway,4
+RockwallTX,Criminal Trespass,3
+RockwallTX,Accident Major,3
+RockwallTX,Burglary Residence,3
+RockwallTX,Assault,3
+RockwallTX,Missing Person,2
+RockwallTX,Smoke Investigation,2
+RockwallTX,Disturbance Family,2
+RockwallTX,Suspicious Activity,2
+RockwallTX,Accident Minor,2
+RockwallTX,Animal Loose Livestock,1
+RockwallTX,Sex Offense,1
+RockwallTX,Alarm,1
+RockwallTX,Pursuit,1
+RockwallTX,Accident Hit & Run,1
+RockwallTX,Welfare Check,1
+rossfordoh,Training,39
+rossfordoh,Suspicious Vehicle,6
+rossfordoh,Fire Incident,6
+rossfordoh,Traffic Crash,6
+rossfordoh,Suspicious Person,4
+rossfordoh,Traffic Stop,3
+rossfordoh,Theft,3
+rossfordoh,Alarm,3
+rossfordoh,Drug Offense,1
+rossfordoh,Special Event,1
+rossfordoh,Weapons Offense,1
+rossfordoh,Assist Other Agency,1
+rossfordoh,Foot Pursuit,1
+RustonLA,TRAINING,90
+RustonLA,Vehicle Accident,27
+RustonLA,Suspicious Person / Activity,26
+RustonLA,Fire,21
+RustonLA,Disturbance,17
+RustonLA,Road Hazard,10
+RustonLA,Traffic Stop,10
+RustonLA,Welfare Concern,9
+RustonLA,Other Criminal Activity,8
+RustonLA,Medical,7
+RustonLA,Alarm - Fire,6
+RustonLA,Shoplifting,5
+RustonLA,Reckless Driver,5
+RustonLA,Alarm - Bank/Business,4
+RustonLA,Loitering,4
+RustonLA,Discharging a Firearm,4
+RustonLA,Warrant Service,4
+RustonLA,Shooting,4
+RustonLA,Stolen Vehicle,4
+RustonLA,Other Non-Criminal,3
+RustonLA,Alarm - Residential,2
+RustonLA,Burglary - Vehicle,2
+RustonLA,Domestic Violence,2
+RustonLA,DWI Checkpoint,2
+RustonLA,Person with a Weapon,2
+RustonLA,Theft,2
+RustonLA,Burglary - Business,1
+RustonLA,Juvenile Related Offense,1
+RustonLA,Lost Child / Person,1
+RustonLA,Investigation,1
+SchaumburgIL,Vehicle Crash,67
+SchaumburgIL,Other,56
+SchaumburgIL,Fire Department Assist,42
+SchaumburgIL,Suspicious Incident/Person/Vehicle,35
+SchaumburgIL,Missing/Endangered Persons,17
+SchaumburgIL,Crimes Against Persons,13
+SchaumburgIL,Disturbance / Domestic,13
+SchaumburgIL,Retail Theft,9
+SchaumburgIL,Outside Department Assist,8
+SchaumburgIL,Other Property Crime,6
+SchaumburgIL,Public Service,2
+SchaumburgIL,Traffic Stop,1
+schenectadyny,911 HANG-UP CALL,283
+schenectadyny,PERSON ANNOYING,208
+schenectadyny,CHECK A SUBJECT,148
+schenectadyny,PERSON W/ WEAPON,98
+schenectadyny,LARCENY JUST OCCURRED,98
+schenectadyny,P.O.P.,93
+schenectadyny,FIGHT,88
+schenectadyny,DOMESTIC DISPUTE,67
+schenectadyny,GROUP ANNOYING,51
+schenectadyny,ASSAULT,49
+schenectadyny,WARRANT,42
+schenectadyny,POLICE WANTED UNKNOWN,37
+schenectadyny,EMOTIONALLY DISTURBED PERSON,32
+schenectadyny,JUVENILE INCIDENT,30
+schenectadyny,BURGLARY IN PROGRESS,29
+schenectadyny,ASSIST A PERSON/AGENCY,23
+schenectadyny,ROBBERY,22
+schenectadyny,TRAFFIC STOP,22
+schenectadyny,TROUBLE W/ CUSTOMER,22
+schenectadyny,VEHICLE ANNOYING,21
+schenectadyny,SUSPICIOUS PERSON,17
+schenectadyny,HOLD-UP/PANIC ALARM,17
+schenectadyny,FOLLOW-UP,17
+schenectadyny,Disturbance Person,16
+schenectadyny,SHOTS FIRED,15
+schenectadyny,ANIMAL CONTROL COMPLAINT,14
+schenectadyny,AUTO ACC PROP DAMAGE,12
+schenectadyny,AUTO ACC UNKNOWN,11
+schenectadyny,AUTO ACC PERS INJURY,10
+schenectadyny,MISSING PERSON,10
+schenectadyny,STOLEN VEH CHECK,8
+schenectadyny,Information,7
+schenectadyny,DRUG COMPLAINT,7
+schenectadyny,FIRE CALL,7
+schenectadyny,EMS CALL,7
+schenectadyny,BURGLAR ALARM,6
+schenectadyny,DISABLED MOTOR VEHICLE,6
+schenectadyny,SUSPICIOUS VEHICLE,6
+schenectadyny,PARKING VIOLATION,5
+schenectadyny,SQUATTERS,5
+schenectadyny,BURGLARY REPORT,5
+schenectadyny,SHOOTING,4
+schenectadyny,NOISE COMPLAINT,4
+schenectadyny,FOUND PROPERTY,4
+schenectadyny,ROAD HAZARD,4
+schenectadyny,Unknown Problem Suspicious Person,3
+schenectadyny,PERSON DOWN,3
+schenectadyny,NOTIFICATION,2
+schenectadyny,EXECUTING A WARRANT,2
+schenectadyny,CAR BLOCKING,2
+schenectadyny,CHECK A TRAFFIC LIGHT,2
+schenectadyny,BOMB THREAT (PD),2
+schenectadyny,NEIGHBOR TROUBLE,2
+schenectadyny,PERSON ATTEMPTING SUICIDE,2
+schenectadyny,ABANDONED VEHICLE,2
+schenectadyny,PERSON EXPOSING SELF,1
+schenectadyny,BOLO,1
+schenectadyny,OPEN WINDOW/DOOR,1
+schenectadyny,LANDLORD/TENANT TROUBLE,1
+schenectadyny,GET A REPORT,1
+schenectadyny,COMMUNITY ENGAGEMENT,1
+schenectadyny,SHOPLIFTER,1
+schenectadyny,OFFICER NEEDS ASSISTANCE,1
+schenectadyny,FIREWORKS,1
+schenectadyny,TREE DOWN,1
+TaylorMIpd,Test flight,284
+TaylorMIpd,Unknown Problem Suspicious Person,86
+TaylorMIpd,Disorderly person,76
+TaylorMIpd,Minor Injury Traffic Collision,37
+TaylorMIpd,Information,27
+TaylorMIpd,Self Initiate ,23
+TaylorMIpd,Road Hazard,21
+TaylorMIpd,Domestic Violence ,20
+TaylorMIpd,Suspicious Circumstances,20
+TaylorMIpd,PDA ,18
+TaylorMIpd,Assault,17
+TaylorMIpd,Alarms,17
+TaylorMIpd,Assist Taylor Fire,17
+TaylorMIpd,Special events,16
+TaylorMIpd,Disturbance Person,14
+TaylorMIpd,Traffic Stop,14
+TaylorMIpd,Violent crime,12
+TaylorMIpd,Welfare & Psychiatric Evaluation,10
+TaylorMIpd,B/E,10
+TaylorMIpd,General Assistance,9
+TaylorMIpd,Sexual crimes,8
+TaylorMIpd,Parking Complaint,7
+TaylorMIpd,Shooting ,7
+TaylorMIpd,Retail Fraud,7
+TaylorMIpd,Robbery,6
+TaylorMIpd,Reckless Driving,6
+TaylorMIpd,Person Down,4
+TaylorMIpd,Serious Injury PDA,4
+TaylorMIpd,Suicidal Person,3
+TaylorMIpd,Felony Assault,2
+TaylorMIpd,Assist Other Agency,2
+TaylorMIpd,Weapons Offense,1
+TaylorMIpd,Missing Person,1
+TaylorMIpd,Larceny,1
+TrainingLeadEastIN,Training Demo,1
+wascopdca,460I BURGLARY IN PROGRESS,5
+wascopdca,902U UNKOWN INJURIES TRAFFIC ACCIDENT,2
+wascopdca,242 BATTERY,2
+wascopdca,904 FIRE,2
+wascopdca,273.5 DOMESTIC VIOLENCE,2
+wascopdca,211S SILENT ALARM,1
+wascopdca,594 VANDALISM,1
+wascopdca,5050 SHOTS HEARD,1
